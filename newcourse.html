@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name = "keywords" content="new,add,online, offline, course"/>
+    <meta name="description" content="Add new course page, allowing users to enter course name, price, image, mode (online or offline), and select one or more instructors."/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel = "icon" href="./addnewcourse.png"/>
+    <title>Add new course</title>
+</head>
+<body>
+    <h1>Add New Course</h1>
+    <form>
+        <label for="name">Course Name:</label>
+        <input id="name" type="text" name="course_name" required/>
+
+        <br/>
+        <label for="price">Course Price: </label>
+        <input id="price" type="number" name="course_price" required/>
+
+        <br/>
+        <label for="img">Course Image: </label>
+        <input id="img" type="file" name="course_img" accept="image/png, image/jpeg, image/gif" required/>
+
+        <br/>
+        <label>Course Mode: </label>
+        <input id="on" type="radio" name="mode" value="Online" required/><label for="on">Online</label>
+        <input id="off" type="radio" name="mode" value="Offline"/><label for="off">Offline</label>
+
+        <br/>
+        <label>Instructor: </label>
+        <input id="ins1" type="checkbox" name="Instructor" value="Instructor1"/><label for="ins1">Ahmad</label>
+        <input id="ins2" type="checkbox" name="Instructor" value="Instructor2"/><label for="ins2">Mohammad</label>
+        <input id="ins3" type="checkbox" name="Instructor" value="Instructor3"/><label for="ins3">Sara</label>
+        <input id="ins4" type="checkbox" name="Instructor" value="Instructor4"/><label for="ins4">Eman</label>
+        <input id="ins5" type="checkbox" name="Instructor" value="Instructor5"/><label for="ins5">Tala</label>
+
+        <br/>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+    <h2>Other Pages</h2>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="mycourses.html">My Courses</a></li>
+    </ul>
+
+</body>
+</html>
